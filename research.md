@@ -44,3 +44,19 @@ We experimentally test how the content of advice, namely, its alignment with com
 increased by giving advice in alignment with common priors. We find, furthermore, that such alignment has hardly any impact on the participants' beliefs about quality of advice. Nevertheless, advice influences participants' guesses in an incentivized task, regardless of their beliefs about the quality of advice itself.
 </p>
 </details>
+
+**[What Digital Twins Need to Know: Distilling Necessary and Sufficient Information for Modeling Organizational Action and Justification](./Digital_Twins.pdf)** 
+*with Corey M. Abramson (Rice University), Daniel L. Chen (TSE), and Benson Njogu Mbau (oTree Foundation)* 
+<details>
+  <summary style="font-size:14px"><b>Read abstract</b></summary>
+
+<p style="font-size:14px"> 
+Organizations are constituted by people, who act and give accounts of both themselves and the group. Digital twins, defined here as simulations of people built with large language models, offer a potentially promising way to represent and understand organizational behavior. This paper examines which sources of information are necessary and what minimum combination is sufficient for effective prediction using twins. Building on classic problems in social science explanation, we examine whether considering the duality of individual and group, the relation
+between action and justification, and how histories shape outcomes can improve twins’ predictions. We constructed information ladders to compare predictions as information is
+sequentially added, withheld or replaced while holding the model fixed. Using European Parliament data, we compare a member’s vote on AI policy and rationale with the twin’s
+predictions. Using Enron emails that are now public, we test what personal history and prior exchanges add to predictions of information flow through a hierarchy. Using synthetic school-
+game records, we compare predictions from a participant’s own prior choices, another participant’s choices, and no history. The next iteration will test additional factors, including
+model types and their interactions. Isolating mechanisms of effective prediction creates opportunities for more effective explanation, while also identifying limitations of twins relative
+to traditional statistical methods for predicting group behavior.
+</p>
+</details>
