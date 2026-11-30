@@ -34,7 +34,7 @@ Firms' production depends on effective information flows across the organisation
 </details>
 <br/>
 
-**[Using Advice Without Considering Its Quality: A Laboratory Experiment of Demand for Advice](./DemandAdvice_BregolinHopfensitzPanova.pdf)** 
+**[Using Advice Without Considering Its Quality: A Laboratory Experiment of Demand for Advice](./DemandAdvice_BregolinHopfensitzPanova.pdf)**  
 *with Astrid Hopfensitz (EMLyon) and Elena Panova (TSE, ISFA Lyon 1)* 
 <details>
   <summary style="font-size:14px"><b>Read abstract</b></summary>
@@ -46,7 +46,7 @@ increased by giving advice in alignment with common priors. We find, furthermore
 </details>
 <br/>
 
-**[What Digital Twins Need to Know: Distilling Necessary and Sufficient Information for Modeling Organizational Action and Justification](./Digital_Twins.pdf)** 
+**[What Digital Twins Need to Know: Distilling Necessary and Sufficient Information for Modeling Organizational Action and Justification](./Digital_Twins.pdf)**  
 *with Corey M. Abramson (Rice University), Daniel L. Chen (TSE), and Benson Njogu Mbau (oTree Foundation)* 
 <details>
   <summary style="font-size:14px"><b>Read abstract</b></summary>
