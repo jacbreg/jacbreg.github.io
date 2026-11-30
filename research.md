@@ -44,6 +44,7 @@ We experimentally test how the content of advice, namely, its alignment with com
 increased by giving advice in alignment with common priors. We find, furthermore, that such alignment has hardly any impact on the participants' beliefs about quality of advice. Nevertheless, advice influences participants' guesses in an incentivized task, regardless of their beliefs about the quality of advice itself.
 </p>
 </details>
+<br/>
 
 **[What Digital Twins Need to Know: Distilling Necessary and Sufficient Information for Modeling Organizational Action and Justification](./Digital_Twins.pdf)** 
 *with Corey M. Abramson (Rice University), Daniel L. Chen (TSE), and Benson Njogu Mbau (oTree Foundation)* 
